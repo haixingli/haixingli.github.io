@@ -18,6 +18,12 @@ The Li Laboratory examines molecules and develops measurement tools at the singl
 
 <p align="center"><code style="color : FireBrick"> 2026 </code></p>
 
+*<code style="color : FireBrick">December 2026.</code>*
+Meiqi and Tianyu both received the 2026 Academic Awards for their outstanding academic performance.
+<p align="center">
+    <img height="300px" src="static/img/news/2026.12ugawards.JPG" alt="2026 UG awards">
+</p>
+
 *<code style="color : FireBrick">September 2026.</code>*
 Yihao and Yidong both received the 2026 Outstanding Academic Performance Award from the School of Graduate Studies.
 
